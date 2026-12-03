@@ -1,0 +1,66 @@
+/* ==================================================
+   ETAPA 06 - SEÇÃO PRINCIPAL (HERO)
+   ================================================== */
+
+/* Estrutura da seção */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 2rem;
+  background-color: #F9FAFB;
+}
+
+/* Área de texto */
+.hero-texto {
+  flex: 1;
+  max-width: 500px;
+}
+
+/* Título principal */
+.hero-texto h1 {
+  font-size: 2.5rem;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+/* Parágrafo */
+.hero-texto p {
+  font-size: 1.125rem;
+  color: #6B7280;
+  margin-bottom: 2rem;
+}
+
+/* Área da imagem */
+.hero-imagem {
+  flex: 1; /* Permite que a imagem ocupe o espaço restante */
+  text-align: center;
+}
+
+/* Imagem responsiva */
+.hero-imagem img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ==================================================
+   ETAPA 07 - BOTÃO DE CHAMADA PARA AÇÃO (CTA)
+   ================================================== */
+
+/* Estilo do botão */
+.btn-cta {
+  background-color: #4F46E5;
+  color: #FFFFFF;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.btn-cta:hover {
+  background-color: #4338CA;
+}

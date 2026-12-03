@@ -1,0 +1,19 @@
+/* ==================================================
+   ETAPA 01 - RESET CSS
+   ================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==================================================
+   ETAPA 02 - CONFIGURAÇÕES GLOBAIS
+   ================================================== */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #F9FAFB;
+  color: #111827;
+}
